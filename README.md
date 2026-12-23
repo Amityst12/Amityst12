@@ -17,16 +17,17 @@ The code for these is private. The projects below are open.
 - [BananoClaude Images](https://github.com/Amityst12/BananoClaude-Images): generate Gemini images from Claude Code with a Google AI subscription, without an API key.
 - [AmitCarousel](https://github.com/Amityst12/amit-carousel): local Instagram carousel generator with full Hebrew support.
 - [ManyMit](https://github.com/Amityst12/ManyMit): Instagram keyword replies that run on your own computer.
-- [The Tribunal](https://github.com/Amityst12/LLM-Project-AmitYehoshaphat): four LLM advocates argue a case, and three LLM judges each give a separate ruling.
 - [Hebrew intent classifier](https://github.com/Amityst12/NLP-IntentClassification): fine-tuned model that sorts Hebrew Instagram messages into lead, support, spam or idle. Team project.
 
 ### 🛠️ Tech stack
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,cs,c,react,nextjs,nodejs,tailwind,postgres,supabase,mysql,docker,vercel&perline=7" alt="Python, JavaScript, TypeScript, C#, C, React, Next.js, Node.js, Tailwind CSS, PostgreSQL, Supabase, MySQL, Docker, Vercel" />
+    <img src="https://skillicons.dev/icons?i=py,js,ts,cs,c,react,nextjs,nodejs,tailwind,postgres,supabase,mysql,docker,vercel,cloudflare&perline=8" alt="Python, JavaScript, TypeScript, C#, C, React, Next.js, Node.js, Tailwind CSS, PostgreSQL, Supabase, MySQL, Docker, Vercel, Cloudflare" />
   </a>
 </p>
+
+**Platforms:** Cloudflare, DNS management, Base44, Resend, Vercel, Supabase
 
 **AI:** Claude API, Gemini API, MCP, Claude Code
 
