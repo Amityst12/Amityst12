@@ -7,10 +7,19 @@ I'm a full stack developer from Holon, Israel. I build web apps, WhatsApp and In
 | Product | What it does | Built with |
 | --- | --- | --- |
 | [LazySpond](https://lazyspond.com) | Replies to Instagram comments, stories and messages, and saves the leads. Used by 30+ connected accounts, with 3,000+ leads captured. | Next.js, Supabase, Meta Graph API |
-| [Digikit](https://digikit.co.il) | Business management for small businesses: CRM, digital proposals and cash flow. | React, Base44 |
+| [Digikit](https://digikit.co.il) | Business management platform with 20+ active small business users: CRM, digital proposals, online booking, cash flow and landing pages. | React, Base44, Google APIs, Resend, MCP |
 | [SheniAI](https://sheniai.com) | WhatsApp agent for fitness studios that invites first-time visitors back for a second class. Built with a partner. | TypeScript, Claude API, WhatsApp Cloud API |
 
-The code for these is private. The projects below are open.
+The code for these is private.
+
+### ⚙️ Inside Digikit
+
+- **Google integrations:** OAuth connections to Google Calendar, Google Tasks and Gmail, with the access reviewed and approved by Google.
+- **Email:** Resend sends reminders, weekly summaries and signed proposals.
+- **Scheduled jobs:** cron jobs handle task and meeting reminders, recurring tasks and weekly summaries.
+- **AI:** an MCP server lets Claude or ChatGPT work with the business data, and AI writes landing pages.
+- **Data separation:** every business has its own workspace, protected by row-level security.
+- **Workflow:** built with Claude Code.
 
 ### 🧩 Open source and course projects
 
