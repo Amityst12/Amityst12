@@ -1,40 +1,41 @@
-# Hi, I'm Amit! 👋  
-**Full-stack Developer • Gamer • Tech Enthusiast**  
+# Hi, I'm Amit Yehoshaphat 👋
 
-- 🎮 Building projects like **[Pilbot](#)** and **[GlugluShooter](#)**
-- 🌐 Freelance brand: **AmitWeb** — fast, lightweight sites for SMBs at **[amitweb.com](https://amitweb.com)**
-- 🌟 Focused on full-stack development
-- 📫 Reach me: **amityst12@gmail.com** · **Portfolio**: https://amityst12.github.io/My-Portfolio/
+I'm a full stack developer from Holon, Israel. I build web apps, WhatsApp and Instagram automations, and AI agents. As a freelancer I've built 50+ websites and lead generation systems for businesses.
 
-### 🛠️ Tech Stack
-- **Programming:** `Python`, `JavaScript`, `TypeScript`, `C#`, `C`
-- **Frontend:** `React`, `Vite`, `TailwindCSS`
-- **Backend:** `Node.js`, `Express`, `Prisma`
-- **Databases:** `MySQL`
-- **DevOps & Tools:** `Docker`, `Git`, `Linux`
-- **APIs:** `Discord Bot API`, `Riot API`, `Firebase`
-- **Fundamentals:** performance-first web, SEO basics, analytics
+### 🚀 Products
 
-### ⚡ Fun Facts
-- 🕹️ I love playing games and building apps/tools around them.  
-- 🎯 Top-ranked TFT (Teamfight Tactics) player in Europe.  
-- 📚 Currently leveling up my React & full-stack patterns.
+| Product | What it does | Built with |
+| --- | --- | --- |
+| [LazySpond](https://lazyspond.com) | Replies to Instagram comments, stories and messages, and saves the leads. Used by 30+ connected accounts, with 3,000+ leads captured. | Next.js, Supabase, Meta Graph API |
+| [Digikit](https://digikit.co.il) | Business management for small businesses: CRM, digital proposals and cash flow. | React, Base44 |
+| [SheniAI](https://sheniai.com) | WhatsApp agent for fitness studios that invites first-time visitors back for a second class. Built with a partner. | TypeScript, Claude API, WhatsApp Cloud API |
 
-### 👨‍🏫 Education
-- **Third-year** Computer Science student @ **HIT – Holon Institute of Technology**  
-- Studied Computer Science from 10th to 12th grade, graduating with outstanding success.
-- Graduate of the **Operational Communications Technician** course (IDF)
+The code for these is private. The projects below are open.
 
-## 🤝 Open to
-- Freelance web builds (React/Tailwind, SEO/analytics, fast deploys)
-- Student roles/internships in Frontend/Fullstack.
+### 🧩 Open source and course projects
 
- ## 🔗 Socials
+- [BananoClaude Images](https://github.com/Amityst12/BananoClaude-Images): generate Gemini images from Claude Code with a Google AI subscription, without an API key.
+- [AmitCarousel](https://github.com/Amityst12/amit-carousel): local Instagram carousel generator with full Hebrew support.
+- [ManyMit](https://github.com/Amityst12/ManyMit): Instagram keyword replies that run on your own computer.
+- [The Tribunal](https://github.com/Amityst12/LLM-Project-AmitYehoshaphat): four LLM advocates argue a case, and three LLM judges each give a separate ruling.
+- [Hebrew intent classifier](https://github.com/Amityst12/NLP-IntentClassification): fine-tuned model that sorts Hebrew Instagram messages into lead, support, spam or idle. Team project.
 
-[![instagram](https://img.icons8.com/fluency/32/instagram-new.png)](https://www.instagram.com/amitweb1/)
-[![website](https://img.icons8.com/fluency/32/internet.png)](https://amityst12.github.io/My-Portfolio/)
-[![steam](https://img.icons8.com/fluent/32/000000/steam.png)](https://steamcommunity.com/profiles/76561199248933798/)
-[![discord](https://img.icons8.com/color/32/000000/discord-logo.png)](https://discordapp.com/users/164734809292144640)
-[![email](https://img.icons8.com/material-rounded/33/eeeeee/filled-message.png)](mailto:amityst12@gmail.com)
+### 🛠️ Tech stack
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=amityst12&layout=compact)
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,js,ts,cs,c,react,nextjs,nodejs,tailwind,postgres,supabase,mysql,docker,vercel&perline=7" alt="Python, JavaScript, TypeScript, C#, C, React, Next.js, Node.js, Tailwind CSS, PostgreSQL, Supabase, MySQL, Docker, Vercel" />
+  </a>
+</p>
+
+**AI:** Claude API, Gemini API, MCP, Claude Code
+
+### 🎓 Background
+
+- B.Sc. in Computer Science, HIT (Holon Institute of Technology), 2023 - 2026
+- Communications specialist in the IDF, now a reservist
+- Top-ranked TFT (Teamfight Tactics) player in Europe
+
+### 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/amityehoshaphat) · [amitweb.com](https://amitweb.com) · [Instagram](https://www.instagram.com/amit.yehoshaphat/) · [amityst12@gmail.com](mailto:amityst12@gmail.com)
